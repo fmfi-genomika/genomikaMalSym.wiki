@@ -1,6 +1,6 @@
 Use steps from https://github.com/fmfi-genomika/genomika-2017/wiki/Protein-coding-genes-from-EnsembleFungi
 
-## Additional tips/suggestions##
+## Additional tips/suggestions ##
 ### Using `gff3togtf.pl` file ###
 
 * after running `perl gff3togtf.pl input.gff > output.gtf 2> output.gtf.stderr11`
