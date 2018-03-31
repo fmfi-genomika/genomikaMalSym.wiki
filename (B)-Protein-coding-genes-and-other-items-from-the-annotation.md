@@ -34,7 +34,7 @@ CREATE TABLE ensOtherLocal (
 * Copy track to DB with: `hgLoadBed -allowStartEqualEnd malSym1 ensOtherLocal otherFeatures.roman.bed -tab -sqlTable=ensOtherLocal.sql`
 
 ### Update and show
-* Write your track info into: `/kentsrc/trackDb/trackDb.ra`
+* Write your track info into: `/kentsrc/trackDb/malSym/malSym1/trackDb.ra`
 ```
 track ensGenesLocal
 shortLabel Ensemble Genes (Local)
