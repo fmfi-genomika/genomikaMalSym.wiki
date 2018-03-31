@@ -12,14 +12,14 @@
 
 * Get correspondence between uniprot gene notation and local gene notation. `blat proteins_malSym1.fa uniprot_malSym1.fasta  -prot output_malSym1.psl`
 
-* Copy generated files from remove server to local machine e.g. using scp. Type below script inside local copy of [genomika-2017](https://github.com/fmfi-genomika/genomika-2017) repository. `scp nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir/* .` (Local)
+* Create `taskM` directory inside local copy of [genomika-2017](https://github.com/fmfi-genomika/genomika-2017) repository in your local machine. Go to this directory and copy generated files (`malSym1_gene_positions.txt`, `output_malSym1.psl` ) from remove server e.g. using scp `scp nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir/* .` (Local)
 
 * Get mapping.
- `python3 ../uniprot_scripts/parse_psl_matches.py output_malSym1.psl > mapping_malSym1.txt` (Local)
+ `python3 taskM/../uniprot_scripts/parse_psl_matches.py output_malSym1.psl > mapping_malSym1.txt` (Local)
 
-* Move downloaded `uniprot-proteome.xml` file to current working folder (Local)
+* Move downloaded `uniprot-proteome.xml` file to `taskM` folder (Local)
 
-* `python3 ../uniprot_scripts/eval_uniprot_positions.py 'uniprot-proteome.xml' mapping_malSym1.txt malSym1_gene_positions.txt malSym1__uniprot` (Local)
+* `python3 taskM/../uniprot_scripts/eval_uniprot_positions.py 'uniprot-proteome.xml' mapping_malSym1.txt malSym1_gene_positions.txt malSym1__uniprot` (Local)
 
 * move generated files back to server (Local)
 ```
