@@ -7,27 +7,27 @@
 
 * Get proteins positions using `hgsql malSym1 -B -e "SELECT * FROM ensGenesLocal" > malSym1_gene_positions.txt`.
 
-* Upload `uniprot_malSym1.fasta` file to your working directory on remove server e.g. using scp.
+* Upload `uniprot_malSym1.fasta` file to your working directory on remove server e.g. using
   `scp uniprot_malSym1.fasta nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir` (Local)
 
-* Get correspondence between uniprot gene notation and local gene notation. `blat proteins_malSym1.fa uniprot_malSym1.fasta  -prot output_malSym1.psl`
+* Get correspondence between uniprot gene notation and local gene notation using `blat proteins_malSym1.fa uniprot_malSym1.fasta  -prot output_malSym1.psl`
 
-* Create `taskM` directory inside local copy of [genomika-2017](https://github.com/fmfi-genomika/genomika-2017) repository in your local machine. Go to this directory and copy generated files (`malSym1_gene_positions.txt`, `output_malSym1.psl` ) from remove server e.g. using scp `scp nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir/* .` (Local)
+* Create `taskM` directory inside local copy of [genomika-2017](https://github.com/fmfi-genomika/genomika-2017) repository in your local machine. Go to this directory and copy generated files (`malSym1_gene_positions.txt`, `output_malSym1.psl` ) from remove server e.g. using `scp nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir/* .` (Local)
 
-* Get mapping.
+* Get mapping using
  `python3 taskM/../uniprot_scripts/parse_psl_matches.py output_malSym1.psl > mapping_malSym1.txt` (Local)
 
 * Move downloaded `uniprot-proteome.xml` file to `taskM` folder (Local)
 
-* `python3 taskM/../uniprot_scripts/eval_uniprot_positions.py 'uniprot-proteome.xml' mapping_malSym1.txt malSym1_gene_positions.txt malSym1__uniprot` (Local)
+* Get positions of uniprot data segments in local gene notation using `python3 taskM/../uniprot_scripts/eval_uniprot_positions.py 'uniprot-proteome.xml' mapping_malSym1.txt malSym1_gene_positions.txt malSym1__uniprot` (Local)
 
-* move generated files back to server (Local)
+* Move generated files back to server (Local)
 ```
 scp malSym1__uniprot_protein.bed nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir
 scp malSym1__uniprot_structure.bed nickname@genomika.compbio.fmph.uniba.sk:/data/your_working_dir
 ```
 
-* load data into db
+* Load data into db
 ```
 hgLoadBed malSym1 uniprotStruct malSym1__uniprot_structure.bed -tab
 hgLoadBed malSym1 uniprotAnnot malSym1__uniprot_protein.bed -tab
@@ -73,5 +73,3 @@ html uniprotAnnot
 cd /kentsrc/trackDb
 make alpha
 ```
-
-
