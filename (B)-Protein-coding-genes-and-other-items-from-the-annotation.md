@@ -37,8 +37,8 @@ CREATE TABLE ensOtherLocal (
 * Write your track info into: `/kentsrc/trackDb/malSym/malSym1/trackDb.ra`
 ```
 track ensGenesLocal
-shortLabel Ensemble Genes (Local)
-longLabel Protein-Coding Genes from Ensemble Genome Database (Local)
+shortLabel Ensemble Genes
+longLabel Protein-Coding Genes from Ensemble Genome Database
 group genes
 priority 39
 visibility pack
@@ -50,11 +50,11 @@ exonArrows on
 baseColorUseCds given
 baseColorDefault genomicCodons
 ```
-* Other features track for sacCer:
+* Other features track for malSym:
 ```
 track ensOtherLocal
-shortLabel Ensemble Other (Local)
-longLabel Other Features from Ensemble Genome Database (Local)
+shortLabel Ensemble Other
+longLabel Other Features from Ensemble Genome Database
 group genes
 priority 39.1
 visibility pack
