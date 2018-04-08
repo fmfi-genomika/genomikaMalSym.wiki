@@ -33,6 +33,31 @@ CREATE TABLE ensOtherLocal (
 ```
 * Copy track to DB with: `hgLoadBed -allowStartEqualEnd malSym1 ensOtherLocal otherFeatures.roman.bed -tab -sqlTable=ensOtherLocal.sql`
 
+### Additional steps
+Inspired by https://github.com/fmfi-genomika/genomikaMalGlo/wiki/Protein-coding-genes-from-NCBI-RefSeq-(malGlo)
+#### Use appropriate IDs for naming genes:
+* Check how many distinct pairs of `transript_id`s and `PROTEIN_ID`s are in `malSym.gtf`:
+```
+cat malSym.gtf |sed -e 's#^.*transcript_id\s"##g' | sed -e 's#";.*\sPROTEIN_ID "# #' | sed -e 's#";.*$##' | uniq | wc -l
+```
+`4484`
+* Check how many distinct `PROTEIN_ID`s are in `malSym.gtf`:
+```
+cat malSym.gtf |sed -e 's#^.*transcript_id\s"##g' | sed -e 's#";.*\sPROTEIN_ID "# #' | sed -e 's#";.*$##' | uniq | awk '{print $2}' | uniq | wc -l
+```
+`4484`
+The same number suggests that `PROTEIN_ID` is unique per each `transcript_id`.
+
+#### mRNA items in other item track are redundant, should be omitted and also items covering entire chromosome (type=region):
+Run `removeTrashlines.py` located in `/data/malSym/geneTrackEnsemble/`.
+```
+python3 removeTrashlines.py < otherFeatures.roman.bed > otherFeaturesFiltered.roman.bed
+```
+And load it in DB:
+```
+hgLoadBed -allowStartEqualEnd malSym1 ensOtherLocal otherFeaturesFiltered.roman.bed -tab -sqlTable=ensOtherLocal.sql
+```
+
 ### Update and show
 * Write your track info into: `/kentsrc/trackDb/malSym/malSym1/trackDb.ra`
 ```
