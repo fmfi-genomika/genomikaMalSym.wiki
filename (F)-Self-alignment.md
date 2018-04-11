@@ -26,6 +26,11 @@ pslToChain tmpC300_70.psl tmpC300_70.chain
 ```
 perl -lane 'if ($F[0] eq "chain" && $F[9] eq "-") { ($F[10],$F[11]) = ($F[8]-$F[11], $F[8]-$F[10]); print join(" ", @F) } else { print }' tmpC300_70.chain > self300_70.chain
 ```
+* Add chains to DB:
+```
+hgLoadChain malSym1 self100_90 self100_90.chain
+hgLoadChain malSym1 self300_70 self300_70.chain
+```
 
 * Add this to `trackDb.ra`:
 ```
