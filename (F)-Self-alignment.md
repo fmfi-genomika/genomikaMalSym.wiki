@@ -35,14 +35,14 @@ hgLoadChain malSym1 self300_70 self300_70.chain
 * Add this to `trackDb.ra`:
 ```
 track selfChain100_90
-shortLabel Self aln >90%id
+shortLabel Self aln90
 longLabel Self alignments with length >100bp, identity >90%
 group varRep
-type chain malSym
+type chain malSym1
 
 track selfChain300_70
-shortLabel Self aln >70%id
+shortLabel Self aln70
 longLabel Self alignments with length >300bp, identity >70%
 group varRep
-type chain malSym
+type chain malSym1
 ```
