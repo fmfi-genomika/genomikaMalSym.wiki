@@ -36,7 +36,7 @@ hgLoadBed malSym1 uniprotAnnot malSym1__uniprot_protein.bed -tab
 * Add track info to `/kentsrc/trackDb/malSym/malSym1/trackDb.ra`
 ```
 track uniprotStruct
-shortLabel uniProtStruct (L)
+shortLabel uniProtStruct
 longLabel uniProt/Structure annotation (Local)
 group genes
 visibility full
