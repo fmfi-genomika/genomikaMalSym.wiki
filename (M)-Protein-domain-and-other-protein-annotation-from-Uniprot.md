@@ -52,7 +52,7 @@ type bed 12
 html uniprotStruct
 
 track uniprotAnnot
-shortLabel uniProtAnnot (L)
+shortLabel uniProtAnnot
 longLabel uniProt Protein annotations (Local)
 group genes
 visibility full
