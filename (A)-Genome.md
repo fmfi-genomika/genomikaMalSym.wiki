@@ -3,7 +3,9 @@ We want to add new organism Malassezia sympodialis.
 We followed last year documentation, which may come in handy:
 
 [Setting up YarLip](https://github.com/fmfi-genomika/genomika-2017/wiki/Setting-up-a-Yarrowia-lipolytica)
+
 [Creating tracks](https://github.com/fmfi-genomika/genomika-2017/wiki/Basics-of-creating-tracks)
+
 [Add track to DB](https://github.com/fmfi-genomika/genomika-2017/wiki/How-to-add-track-to-DB-and-display-it-on-page)
 
 If you want to replicate this process, follow these steps.
@@ -23,14 +25,14 @@ mkdir -p bed/{chromInfo,gc5Base}
 awk '{printf "%s\t%d\t/my/path/gbdb/malSym1/malSym1.2bit\n", $1, $2}' chrom.sizes > bed/chromInfo/chromInfo.tab
 ```
 
-1. Make sure, you have properly set up `.hg.conf` in your `~/` directory. This file can be found in `/data/.hg.conf` and sets up a connection parameters to database. Then create new db with `hgsql -e "create database malSym1;" mysql`
-1. Run following commands to load basic table structures:
+4. Make sure, you have properly set up `.hg.conf` in your `~/` directory. This file can be found in `/data/.hg.conf` and sets up a connection parameters to database. Then create new db with `hgsql -e "create database malSym1;" mysql`
+5. Run following commands to load basic table structures:
 ```
 hgsql malSym1 < /kentsrc/kent/src/hg/lib/grp.sql
 hgLoadSqlTab malSym1 chromInfo /kentsrc/kent/src/hg/lib/chromInfo.sql ./bed/chromInfo/chromInfo.tab -notOnServer
 ```
 
-1. Set up GC5Base track
+6. Set up GC5Base track
 ```
 hgGcPercent -wigOut -doGaps -file=stdout -win=5 -verbose=0 malSym1 malSym1.2bit | wigEncode stdin bed/gc5Base/gc5Base.{wig,wib}
 hgGoldGapGl malSym1 malSym1.agp
@@ -39,7 +41,7 @@ mkdir wib
 ln -s $( readlink -m bed ) wib/
 hgLoadWiggle -pathPrefix=/gbdb/malSym1/wib malSym1 gc5Base bed/gc5Base/gc5Base.wig
 ```
-1. add species to `hgcentral` database. Look on the other values inserted into the table and description of the tables to insert specific values to following tables. Taxonomy ID can be found at https://www.ncbi.nlm.nih.gov/taxonomy
+7. add species to `hgcentral` database. Look on the other values inserted into the table and description of the tables to insert specific values to following tables. Taxonomy ID can be found at https://www.ncbi.nlm.nih.gov/taxonomy
 
 ```
 hgsql hgcentral -e '
@@ -48,7 +50,7 @@ insert into defaultDb values ("M. sympodialis","malSym1");
 insert into genomeClade values ("M. sympodialis","other",50 );
 ```
 
-1. go to directory `/kentsrc/trackDb`, add malSym1 into `makefile`,look for line `DBS =`,
+8. go to directory `/kentsrc/trackDb`, add malSym1 into `makefile`,look for line `DBS =`,
 update/create `trackDB.ra` in directory `/kentsrc/trackDb/malSym/malSym1/`, insert following lines:
 ```
 track gcPercent
