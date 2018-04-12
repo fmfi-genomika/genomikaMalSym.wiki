@@ -12,8 +12,8 @@ I have used ustilago_maydis model (fungi) since there's no MalSym model. Quote f
 Note that for closely related species usually only one version is necessary.
 For example, the human version is good for all mammals.
 ```
-3. Postprocess the GTF file. 
-Note that last column of GTF file has invalid format for `feature=gene` and `feature=transcript`. We can simply remove these lines since gtfToGenePred can infer the starts and ends of genes from `feature=start_codon` and `feature=stop_codon`. We can also remove comments.
+3. Postprocess GTF file. 
+Note that the last column of GTF file has invalid format for `feature=gene` and `feature=transcript`. We can simply remove these lines since gtfToGenePred can infer the starts and ends of genes from `feature=start_codon` and `feature=stop_codon`. We can also remove comments.
 ```
 cat augustus.gtf | \
 grep -v "^#" | \
