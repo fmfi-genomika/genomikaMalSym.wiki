@@ -3,7 +3,9 @@
 1. Download and install software from http://bioinf.uni-greifswald.de/augustus/ (Already installed on compbio cluster) -- I have used augustus 3.2.3 since that was the version installed on compbio.
 2. Run augustus (takes around 10 minutes):
 ```
-augustus --uniqueGeneId=true --species=ustilago_maydis --progress malSym1.fa > augustus.gtf
+augustus --uniqueGeneId=true \
+         --species=ustilago_maydis \
+         --progress malSym1.fa > augustus.gtf
 ``` 
 I have used ustilago_maydis model (fungi) since there's no MalSym model. Quote from Augustus docs:
 ```
@@ -13,7 +15,9 @@ For example, the human version is good for all mammals.
 3. Postprocess the GTF file. 
 Note that last column of GTF file has invalid format for `feature=gene` and `feature=transcript`. We can simply remove these lines since gtfToGenePred can infer the starts and ends of genes from `feature=start_codon` and `feature=stop_codon`. We can also remove comments.
 ```
-cat augustus.gtf | grep -v "^#" | grep -Pv "\t(gene|transcript)\t" > augustus2.gtf
+cat augustus.gtf | \
+grep -v "^#" | \
+grep -Pv "\t(gene|transcript)\t" > augustus2.gtf
 ``` 
 4. Convert GTF to GenePredExt:
 ```
