@@ -28,8 +28,8 @@ perl -lane 'if ($F[0] eq "chain" && $F[9] eq "-") { ($F[10],$F[11]) = ($F[8]-$F[
 ```
 * Add chains to DB:
 ```
-hgLoadChain malSym1 self100_90 self100_90.chain
-hgLoadChain malSym1 self300_70 self300_70.chain
+hgLoadChain malSym1 selfChain100_90 self100_90.chain
+hgLoadChain malSym1 selfChain300_70 self300_70.chain
 ```
 
 * Add this to `trackDb.ra`:
