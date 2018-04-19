@@ -99,7 +99,7 @@ autoScale off
 maxHeightPixels 50:50:11
 html malSymMultAlignLocal
 ```
-**Warning**: speciesOrder should NOT contain the reference organism name.
+**Warning**: speciesOrder should NOT contain the reference organism name. The line speciesOrder contains all the organism that were used in multiple alignment except the reference on.
 
 ```
 make alpha
