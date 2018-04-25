@@ -24,7 +24,7 @@ dyStringPrintf(dy,"function hideWarnBox() {"
 Default error message can be used for unexpected errors to do not show possible bug details to user, which might be also misleading. The previous error message can be instead logged to browser console.
 
 Edit `htmlVaWarn` function of the `htmshell.c` file.
-Remove `<ul>` and `<li>` from the dialog. Use `<p>` instead. Look for the snippet below and change it to.
+Remove `<ul>` and `<li>` from the dialog. Use `<p>` instead. Look for the snippet below and change it to:
 ```
 dyStringPrintf(dy,
     "showWarnBox();"
@@ -68,5 +68,5 @@ Change directory to `/kentsrc/kent/src/` and run `make alpha`.
 Then change directory to `/kentsrc/kent/src/hg` and run `make alpha`.
 
 ## Possible improvements
-* Detect dead code in `utils.js` and get rid of it
-* Get rid of creating .js functions in .c files, move to utils.js or other .js file
+* Detect dead code in `utils.js` and get rid of it.
+* Get rid of creating .js functions in .c files, move to utils.js or other .js file.
