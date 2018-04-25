@@ -51,7 +51,11 @@ Set default warning page while still not touching the previous code. Look for `h
 char *tmpWarning = "Something went wrong!";
 char *warningBR = htmlWarnEncode(tmpWarning);
 ```
+### Compile changes
+Change directory to `/kentsrc/kent/src/` and run `make alpha`.
 
-### Possible improvements
+Then change directory to `/kentsrc/kent/src/hg` and run `make alpha`.
+
+## Possible improvements
 * Detect dead code in `utils.js` and get rid of it
 * Get rid of creating .js functions in .c files, move to utils.js or other .js file
