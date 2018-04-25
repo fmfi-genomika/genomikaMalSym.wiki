@@ -1,0 +1,28 @@
+### Where are .js files stored?
+
+See `/kentsrc/kent/src/hg/js`.
+
+### How to compile changes in .js files?
+  Save the file (also if nothing was changed, in case that the corresponding file in apache folder was modified directly).
+
+Run `make top` and then `make alpha`.
+
+### How to compile changes in .c files?
+  Change directory to `/kentsrc/kent/src/` and run `make alpha`.
+
+
+  Then change directory to `/kentsrc/kent/src/hg` and run `make alpha`.
+
+###  From which directory are files served to client?
+  See `/usr/local/apache/`.
+
+  Javascript files are served from `/usr/local/apache/htdocs/js`.
+
+###  What is the main/root file of the application?
+The `/kentsrc/kent/src/lib/htmshell.c` file is responsible for rendering the skeleton of the application.
+
+### Where do I find the docs?
+There is bunch of README files across the directories.
+
+###  Search specific pattern in folders?
+  This might help `grep -rnw '/path/to/somewhere/' -e 'pattern'`.
