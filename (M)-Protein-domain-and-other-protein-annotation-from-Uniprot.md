@@ -19,7 +19,8 @@
 
 * Move downloaded `uniprot-proteome.xml` file to `taskM` folder (Local)
 
-* Get positions of uniprot data segments in local gene notation using `python3 taskM/../uniprot_scripts/eval_uniprot_positions.py 'uniprot-proteome.xml' mapping_malSym1.txt malSym1_gene_positions.txt malSym1__uniprot` (Local)
+* Get positions of uniprot data segments in local gene notation using `python3 taskM/../uniprot_scripts/eval_uniprot_positions.py 'uniprot-proteome.xml' mapping_malSym1.txt malSym1_gene_positions.txt malSym1__uniprot`.
+To include the **desciption tag** from xml file use `eval_uniprot_positions.py` script from https://github.com/fmfi-genomika/genomikaMalSym/blob/master/eval_uniprot_positions.py instead. (Local)
 
 * Move generated files back to server (Local)
 ```
