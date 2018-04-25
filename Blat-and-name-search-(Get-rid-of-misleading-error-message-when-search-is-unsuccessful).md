@@ -46,10 +46,21 @@ dyStringPrintf(dy,"function showWarnBox() {"
 
 ```
 
-Set default warning page while still not touching the previous code. Look for `htmlWarnEncode` function.
+Set default warning page while still not touching the previous code and
+log previous error to console. Look for `htmlWarnEncode` function.
 ```
 char *tmpWarning = "Something went wrong!";
+char *fullWarning = javascriptEncode(htmlWarnEncode(warning));
 char *warningBR = htmlWarnEncode(tmpWarning);
+
+....
+
+dyStringPrintf(dy,
+    "showWarnBox();"
+    "var warnList=document.getElementById('warnList');"
+    "console.error('%s');"
+    "warnList.innerHTML += '%s';\n", fullWarning, jsEncodedMessage);
+
 ```
 ### Compile changes
 Change directory to `/kentsrc/kent/src/` and run `make alpha`.
