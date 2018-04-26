@@ -1,0 +1,1 @@
+We want to display differences between different strains of the same specie, our reference strain is 'ATCC 42132' 
