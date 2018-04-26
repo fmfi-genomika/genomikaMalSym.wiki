@@ -36,6 +36,8 @@ track myTrack
 html myTrack.html
 ``` 
 
+Run `make alpha` from `/kentsrc/trackDb/` directory.
+
 Some tracks already contains .html files in the `/kentsrc/trackDb/` directory and may be reusued. The the .html
 file does not override current content, but is appened to it.
 
