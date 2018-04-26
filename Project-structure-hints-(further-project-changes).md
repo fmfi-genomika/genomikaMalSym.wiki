@@ -24,5 +24,20 @@ The `/kentsrc/kent/src/lib/htmshell.c` file is responsible for rendering the ske
 ### Where do I find the docs?
 There is bunch of README files across the directories.
 
+### How do I add description to each track?
+Create .html file in `/kentsrc/trackDb/` directory e.g. `myTrack.html`.
+
+Add `myTrack.html` file to `/kentsrc/trackDb/myGenome/.../trackDb.ra` file as below:
+```
+track myTrack
+
+...
+
+html myTrack.html
+``` 
+
+Some tracks already contains .html files in the `/kentsrc/trackDb/` directory and may be reusued. The the .html
+file does not override current content, but is appened to it.
+
 ###  Search specific pattern in folders?
   This might help `grep -rnw '/path/to/somewhere/' -e 'pattern'`.
