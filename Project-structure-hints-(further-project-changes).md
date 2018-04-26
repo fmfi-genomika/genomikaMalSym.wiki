@@ -25,21 +25,21 @@ The `/kentsrc/kent/src/lib/htmshell.c` file is responsible for rendering the ske
 There is bunch of README files across the directories.
 
 ### How do I add description to each track?
-Create .html file in `/kentsrc/trackDb/` directory e.g. `myTrack.html`.
+Create .html file in `/kentsrc/trackDb/myGenome/.../` directory e.g. `myTrack.html`.
 
-Add `myTrack.html` file to `/kentsrc/trackDb/myGenome/.../trackDb.ra` file as below:
+Add `myTrack.html` file to `/kentsrc/trackDb/myGenome/.../trackDb.ra` file as shown below (without .html extension):
 ```
 track myTrack
 
 ...
 
-html myTrack.html
+html myTrack
 ``` 
 
 Run `make alpha` from `/kentsrc/trackDb/` directory.
 
 Some tracks already contains .html files in the `/kentsrc/trackDb/` directory and may be reusued. The the .html
-file does not override current content, but is appened to it.
+file does not override current content, but is appened to it. Rather than changing this file, create a copy as it might be shared by multiple genomes.
 
 ###  Search specific pattern in folders?
   This might help `grep -rnw '/path/to/somewhere/' -e 'pattern'`.
