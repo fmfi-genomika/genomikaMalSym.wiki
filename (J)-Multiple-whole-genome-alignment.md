@@ -32,7 +32,9 @@ TREE="((malRes1 malGlo1) ((((malSym1 (malDer1 malCap1)) malEqu1) malNana1) malPa
 
 # Create the Alignment
 
-Extract each of the genomes and run it through a preprocessing script, that makes sure it is in the correct format for the TBA program. For example:
+**Input:** Fasta files for each organism named in the format `name.fa`.
+
+Extract each of the genomes and run it through a preprocessing script, that makes sure it is in the correct format for TBA program. For example:
 ```
 ORGS="malSym1 malGlo1 malRes1 malDer1 malCap1 malEqu1 malNana1 malPac1"
 
