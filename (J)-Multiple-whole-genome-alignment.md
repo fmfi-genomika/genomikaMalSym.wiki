@@ -2,6 +2,7 @@
 
 # Download Data
 
+This is basically task I.
 Download the `.fna` files of the following:  
 
 - [M. pachydermatis](https://www.ncbi.nlm.nih.gov/genome/39880)
