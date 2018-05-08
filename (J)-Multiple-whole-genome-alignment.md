@@ -73,17 +73,15 @@ Again, wait until the tasks complete and then run
 ```bash
 binqsub -N R-tba "tba \""${TREE}"\" *.sing.maf tmp.maf"
 ```
-
-Create the final alignment file:
-
+Order the species:
 ```
 mafOrder tmp.maf order.list tmp2.maf
 mafFilter -needComp=$REF -minRow=1 tmp2.maf >tmp3.maf
+```
+Split MAF into chromosomes and sort every chromosome:
+```
 mafSplit -byTarget -useHashedName=16 ignore_arg aln-parts/ tmp3.maf
 mkdir new-aln-parts
-```
-Replace malSym1 by your organism name:
-```
 for f in aln-parts/*; do maf_sort $f $REF > new-$f; done;
 cat new-aln-parts/* | grep -v eof > aln.maf
 ```
