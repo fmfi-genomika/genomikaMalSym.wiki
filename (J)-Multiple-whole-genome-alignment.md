@@ -24,7 +24,9 @@ ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/264/725/GCA_001264725.1_ASM126472
 
 **We recommend renaming the downloaded files to their respective organism abbreviations (e.g. malRes.fa)**
 
-For the future use, we extracted a phylogenetic tree of related species from [this figure (on the right)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634964/figure/pgen.1005614.g003/) in Newick format with commas replaced by spaces.
+# Phylogenetic Tree
+
+We extracted the phylogenetic tree of related species from [this figure (on the right)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634964/figure/pgen.1005614.g003/) in Newick format with commas replaced by spaces.
 
 ```
 TREE="((malRes1 malGlo1) ((((malSym1 (malDer1 malCap1)) malEqu1) malNana1) malPac1))"
