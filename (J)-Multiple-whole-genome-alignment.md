@@ -63,7 +63,7 @@ And only after they all finished, run
 
 Again, wait until the tasks complete and then run
 ```bash
-binqsub -N R-tba 'tba "${TREE}" *.sing.maf tmp.maf'
+binqsub -N R-tba "tba \""${TREE}"\" *.sing.maf tmp.maf"
 ```
 
 Create the final alignment file:
