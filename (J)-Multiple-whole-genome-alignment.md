@@ -91,7 +91,7 @@ cat new-aln-parts/* | grep -v eof > aln.maf
 Load the data into database:
 ```
 hgLoadMafSummary malSym1 malSymMultAlignLocal aln.maf
-hgLoadMaf malSym1 malSymMultAlignLocal aln.maf
+hgLoadMaf malSym1 malSymMultAlignLocal
 ```
 Add this configuration to `trackDb.ra`:
 ```
