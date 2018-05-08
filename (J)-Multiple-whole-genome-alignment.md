@@ -79,7 +79,7 @@ Create the final alignment file:
 ```
 mafOrder tmp.maf order.list tmp2.maf
 mafFilter -needComp=$REF -minRow=1 tmp2.maf >tmp3.maf
-mafSplit -byTarget -useHashedName=16 ggg aln-parts/ tmp3.maf
+mafSplit -byTarget -useHashedName=16 ignore_arg aln-parts/ tmp3.maf
 mkdir new-aln-parts
 ```
 Replace malSym1 by your organism name:
