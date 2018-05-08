@@ -22,7 +22,7 @@ ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/600/775/GCA_001600775.1_JCM_11348
 - [M. restricta](https://www.ncbi.nlm.nih.gov/genome/702)
 ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/264/725/GCA_001264725.1_ASM126472v1/GCA_001264725.1_ASM126472v1_genomic.fna.gz
 
-**We recommend renaming the downloaded files to their respective organism abbreviations (e.g. malRes)**
+**We recommend renaming the downloaded files to their respective organism abbreviations (e.g. malRes.fa)**
 
 For the future use, we extracted a phylogenetic tree of related species from [this figure (on the right)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634964/figure/pgen.1005614.g003/) in Newick format with commas replaced by spaces.
 
