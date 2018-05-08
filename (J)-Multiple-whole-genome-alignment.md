@@ -2,7 +2,7 @@
 
 # Download Data
 
-Downloaded the `.fna` files of the following:  
+Download the `.fna` files of the following:  
 
 - [M. pachydermatis](https://www.ncbi.nlm.nih.gov/genome/39880)
 ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/278/385/GCF_001278385.1_MalaPachy/GCF_001278385.1_MalaPachy_genomic.fna.gz
