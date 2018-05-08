@@ -75,6 +75,7 @@ binqsub -N R-tba "tba \""${TREE}"\" *.sing.maf tmp.maf"
 ```
 Order the species:
 ```
+echo $ORGS | tr ' ' '\n' > order.list
 mafOrder tmp.maf order.list tmp2.maf
 mafFilter -needComp=$REF -minRow=1 tmp2.maf >tmp3.maf
 ```
