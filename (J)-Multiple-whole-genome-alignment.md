@@ -34,10 +34,11 @@ TREE="((malRes1 malGlo1) ((((malSym1 (malDer1 malCap1)) malEqu1) malNana1) malPa
 
 Extract each of the genomes and run it through a preprocessing script, that makes sure it is in the correct format for the TBA program. For example:
 ```
-name="malXYZ"
-zcat ${name}.fa.gz > tmp
-../scripts/preprocFa.pl ${name}1 < tmp > ${name}1
+ORGS="malSym1 malGlo1 malRes1 malDer1 malCap1 malEqu1 malNana1 malPac1"
 
+for name in `echo $ORGS`; do
+        ./preprocFa.pl ${name} < ${name}.fa > ${name}
+done
 ```
 
 Next we run a script, that generates a tasklist for the alignment. The -F argument should be the name of your reference organism:
@@ -61,7 +62,9 @@ And only after they all finished, run
 `bash cov_tasks`
 
 Again, wait until the tasks complete and then run
-`binqsub -N R-tba 'tba "${TREE}" *.sing.maf tmp.maf'`
+```bash
+binqsub -N R-tba 'tba "${TREE}" *.sing.maf tmp.maf'
+```
 
 Create the final alignment file:
 
