@@ -84,7 +84,7 @@ mkdir new-aln-parts
 ```
 Replace malSym1 by your organism name:
 ```
-ls aln-parts/* | perl -lane 'system("maf_sort $F[0] malSym1 >new-$F[0]")'
+for f in aln-parts/*; do maf_sort $f $REF > new-$f; done;
 cat new-aln-parts/* | grep -v eof > aln.maf
 ```
 
