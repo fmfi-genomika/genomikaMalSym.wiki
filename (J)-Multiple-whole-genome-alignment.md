@@ -84,6 +84,9 @@ Split MAF into chromosomes and sort every chromosome:
 mafSplit -byTarget -useHashedName=16 ignore_arg aln-parts/ tmp3.maf
 mkdir new-aln-parts
 for f in aln-parts/*; do maf_sort $f $REF > new-$f; done;
+```
+Merge back into a single file:
+```
 cat new-aln-parts/* | grep -v eof > aln.maf
 ```
 
