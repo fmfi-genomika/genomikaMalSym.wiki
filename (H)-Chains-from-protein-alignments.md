@@ -36,5 +36,17 @@ In this step we download information about both genomes from database, involves 
 `
 
 ## 6.
+We need to convert downloaded data to genomic coordinates. For this purpose we use script /data/proteinChains/protein_psl_to_genome_psl.py
+
+`python3 protein_psl_to_genome_psl.py malSym1_gene_positions.txt malGlo1_gene_positions.txt malSym1_chrom_lengths.txt malGlo1_chrom_lengths.txt  pls.psl > chains.psl`
+
+## 7.
+
+According to Task description we need to convert psl file into .chain format. Output of this conversion we can use to create our track.
+
+`pslToChain chains.psl chains.chain`
+`hgLoadChain malSym1 proteinChains chains.chain`
+
+
 
 
