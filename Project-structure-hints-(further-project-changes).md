@@ -45,5 +45,8 @@ file does not override current content, but is appened to it. Rather than changi
 Create `description.html` file in the `/gbdb/yourGenome/html` folder. The `yourGenome` might
 be `malSym1` or whatever alias you use for the genome.
 
+To add custom image accessible from `description.html` file add it to `/usr/local/apache/htdocs/images/` folder.
+Image can be easily download directly from command line using `curl url > myImage.png`.
+
 ###  Search specific pattern in folders?
   This might help `grep -rnw '/path/to/somewhere/' -e 'pattern'`.
