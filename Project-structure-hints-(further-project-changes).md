@@ -41,5 +41,9 @@ Run `make alpha` from `/kentsrc/trackDb/` directory.
 Some tracks already contains .html files in the `/kentsrc/trackDb/` directory and may be reusued. The the .html
 file does not override current content, but is appened to it. Rather than changing this file, create a copy as it might be shared by multiple genomes.
 
+### How do I add description for a genome?
+Create `description.html` file in the `/gbdb/yourGenome/html` folder. The `yourGenome` might
+be `malSym1` or whatever alias you use for the genome.
+
 ###  Search specific pattern in folders?
   This might help `grep -rnw '/path/to/somewhere/' -e 'pattern'`.
