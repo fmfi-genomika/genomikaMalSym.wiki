@@ -39,9 +39,10 @@ Copy the file to gbdb and load it into the database:
 ```
 mkdir -p /gbdb/${ORG}/${ORG}AlignConsLocal
 cp ${ORG}.wib /gbdb/${ORG}/${ORG}AlignConsLocal
-hgLoadWiggle  -pathPrefix=/gbdb/${ORG}/${ORG}AlignConsLocal ${ORG} ${ORG}AlignConsLocal ${ORG}.wig
+hgLoadWiggle  -pathPrefix=/gbdb/${ORG}/${ORG}AlignConsLocal \
+   ${ORG} ${ORG}AlignConsLocal ${ORG}.wig
 ```
-Add track to trackDb.ra:
+Add the track to trackDb.ra:
 ```
 track malSym1AlignConsLocal                                                                                                                                                                                                                    
 shortLabel Multiz PhastCons                                                                                                                                                                                                                    
