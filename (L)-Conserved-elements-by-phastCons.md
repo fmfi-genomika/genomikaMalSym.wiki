@@ -1,0 +1,1 @@
+**Goal**: Get a score for each position which says how much is the position conserved among the other organisms from multiple alignment in task J.
