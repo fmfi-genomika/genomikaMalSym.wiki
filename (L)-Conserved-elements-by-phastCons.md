@@ -32,3 +32,30 @@ ORG="malSym1"
 cat wigs/*.wig > ${ORG}.pp
 wigEncode ${ORG}.pp ${ORG}.wig ${ORG}.wib
 ```
+
+# Create the Track
+
+Copy the file to gbdb and load it into the database:
+```
+mkdir -p /gbdb/${ORG}/${ORG}AlignConsLocal
+cp ${ORG}.wib /gbdb/${ORG}/${ORG}AlignConsLocal
+hgLoadWiggle  -pathPrefix=/gbdb/${ORG}/${ORG}AlignConsLocal ${ORG} ${ORG}AlignConsLocal ${ORG}.wig
+```
+Add track to trackDb.ra:
+```
+track malSym1AlignConsLocal                                                                                                                                                                                                                    
+shortLabel Multiz PhastCons                                                                                                                                                                                                                    
+longLabel Multiz7way Convervation by PhastCons                                                                                                                                                                                                 
+group compGeno                                                                                                                                                                                                                                 
+visibility full                                                                                                                                                                                                                                
+noInherit on                                                                                                                                                                                                                                   
+configurable on                                                                                                                                                                                                                                
+type wig -5 5                                                                                                                                                                                                                                  
+maxHeightPixels 100:50:11                                                                                                                                                                                                                      
+viewLimits -1:2                                                                                                                                                                                                                                
+autoScale off                                                                                                                                                                                                                                  
+spanList 1                                                                                                                                                                                                                                     
+windowingFunction mean                                                                                                                                                                                                                         
+color 40,40,120                                                                                                                                                                                                                                
+altColor 120,40,40                                                              
+```
