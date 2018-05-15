@@ -3,7 +3,7 @@
 # Download Data
 
 This is basically task I.
-Download fasta files for all genomes:  
+Download fasta files for all organisms which you want to align:  
 
 - [M. pachydermatis](https://www.ncbi.nlm.nih.gov/genome/39880)
 ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/278/385/GCF_001278385.1_MalaPachy/GCF_001278385.1_MalaPachy_genomic.fna.gz
