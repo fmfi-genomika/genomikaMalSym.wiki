@@ -91,7 +91,7 @@ cat new-aln-parts/* | grep -v eof > aln.maf
 ```
 ## Notice
 
-The MAF file sometimes contains characters such as 'DKMRSWY' in the alignment. I don't know why. It does comply with [MAF specs](http://genome.ucsc.edu/FAQ/FAQformat.html#format5). You can remove them by using [this script](https://github.com/fmfi-genomika/genomikaMalGlo/blob/master/replace_bad_chars.py).
+The MAF file sometimes contains characters such as 'DKMRSWY' in the alignment. I don't know why. It is not protein alignment so it does comply with [MAF specs](http://genome.ucsc.edu/FAQ/FAQformat.html#format5). You can remove them by using [this script](https://github.com/fmfi-genomika/genomikaMalGlo/blob/master/replace_bad_chars.py).
 
 # Create the Track
 
