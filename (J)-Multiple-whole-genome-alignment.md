@@ -89,7 +89,7 @@ Merge back into a single file:
 ```
 cat new-aln-parts/* | grep -v eof > aln.maf
 ```
-## Notice
+## Possible Problem
 
 The MAF file sometimes contains characters such as 'DKMRSWY' in the alignment. I don't know why. It is not protein alignment so it does comply with [MAF specs](http://genome.ucsc.edu/FAQ/FAQformat.html#format5). You can remove them by using [this script](https://github.com/fmfi-genomika/genomikaMalGlo/blob/master/replace_bad_chars.py).
 
