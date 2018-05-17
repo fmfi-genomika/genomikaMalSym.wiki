@@ -3,7 +3,9 @@
 ### Create bigwig from bam file
 * Download bam files from [the site](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-4589/)
 * Use samtools to sort bam file 
-```samtools sort <input>.bam <input>.sorted.bam```
+```
+samtools sort <input>.bam <input>.sorted.bam
+```
 * Now, create index file for bam files (.bai suffix) 
 ```
 samtools index <input>.sorted.bam
