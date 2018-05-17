@@ -50,3 +50,10 @@ Image can be easily download directly from command line using `curl url > myImag
 
 ###  Search specific pattern in folders?
   This might help `grep -rnw '/path/to/somewhere/' -e 'pattern'`.
+
+### Fix search error (WIP, few notes)
+* the browser looks for `/gbdb/malSym1/transMap/V4/malSym1.ensembl.transMapV4.bigPsl` file which does not exist even for sacCer3, but if query gene is not found also sasCer3 searches for that file and error is displayed
+* `.bigPsl` is a table format commonly used to store alignments
+* in documentation (https://genome.ucsc.edu/goldenPath/help/bigPsl.html) one should create `.bigPsl` file along with `fetchChromSizes` command which seems to be unavailble
+* the `/kentsrc/kent/src/hg/hgTracks/hgTracks.c` file takes care of search form submissions (more than 9000 lines)
+* there seems to be no breaking changes it sacCer `/gbdb` or `/data` folders, nor in database specific to genes tracks
