@@ -24,6 +24,11 @@ cat <input>.raw.wig | wigEncode stdin <output>.wig <output>.wib
 ```
 wigToBigWig <input>.wig chrom.size <output>.bw
 ```
+> be sure that chromosome names from bam file are same as those in chrom.size
+>
+> in this case chromosome names were different
+>
+> since there are just 9 chromosomes it was renamed manually not with script
 ### Add big wig file to genome browser
 * Inside hgsql run following commands
 
