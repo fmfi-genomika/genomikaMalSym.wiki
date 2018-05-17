@@ -1,6 +1,6 @@
 **Genomika-2018**
 
-A project to create a local copy of [UCSC genome](http://genome-euro.ucsc.edu/) browser and to populate it with browsers of several yeast species. The project is part of [Genomics course](https://sluzby.fmph.uniba.sk/infolist/en/2-INF-269_15.html) at Comenius University.
+A project to create a [local copy](http://genomika.compbio.fmph.uniba.sk/) of [UCSC genome](http://genome-euro.ucsc.edu/) browser and to populate it with browsers of several yeast species. The project is part of [Genomics course](https://sluzby.fmph.uniba.sk/infolist/en/2-INF-269_15.html) at Comenius University.
 
 **Warning! trackDb moved to /kentSrc/trackDb instead of /kentsrc/kent/**
 
