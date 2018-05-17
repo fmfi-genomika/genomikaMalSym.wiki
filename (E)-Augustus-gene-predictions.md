@@ -36,7 +36,7 @@ make alpha
 # Track Description
 
 If you want to have a separate augustus track description for every organism in the genome browser I recommend to copy the augustus track configuration from `trackDb.ra` to `organism/trackDb.ra` and then create a separate HTML file with a description for the given organism.
-See this tutorial how to add the track description [here](https://github.com/fmfi-genomika/genomikaMalSym/wiki/Project-structure-hints-(further-project-changes))
+See this tutorial how to add the track description [here](https://github.com/fmfi-genomika/genomikaMalSym/wiki/Project-structure-hints-(further-project-changes)).
 
 # Useful Links
 
